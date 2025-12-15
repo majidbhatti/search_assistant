@@ -1,0 +1,53 @@
+{
+  "schema_version": "v1",
+  "client_id": "demo_shop",
+  "display_name": "Demo Shop",
+  "field_mappings": {
+    "q": {
+      "target": "title_description",
+      "type": "text",
+      "ops": [
+        "contains"
+      ]
+    },
+    "brand": {
+      "target": "brand_name",
+      "type": "text",
+      "ops": [
+        "in"
+      ]
+    },
+    "price": {
+      "target": "unit_price",
+      "type": "number",
+      "ops": [
+        "<=",
+        ">=",
+        "between"
+      ]
+    },
+    "color": {
+      "target": "color",
+      "type": "enum",
+      "ops": [
+        "in"
+      ]
+    },
+    "size": {
+      "target": "size",
+      "type": "text",
+      "ops": [
+        "in"
+      ]
+    },
+    "in_stock": {
+      "target": "in_stock",
+      "type": "boolean",
+      "ops": [
+        "equals"
+      ]
+    }
+  },
+  "enums": {},
+  "synonyms": {}
+}
